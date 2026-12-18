@@ -1,6 +1,6 @@
 {
   "name": "snik-quiz",
-  "version": "26.10",
+  "version": "26.12",
   "description": "SNIK Multiple Choice Quiz.",
   "main": "main.jsx",
   "scripts": {
@@ -15,15 +15,15 @@
   "author": "Konrad Höffner. Original Webpack Version by David Ra Youssef (davidradeveloper@gmail.com)",
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6"
+    "@biomejs/biome": "2"
   },
   "keywords": ["react", "quiz", "test", "react-component"],
   "dependencies": {
-    "@vitejs/plugin-legacy": "^8.2.4",
-    "@vitejs/plugin-react": "^6.2.1",
-    "prop-types": "^15.8.1",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "vite": "^8.3.6"
+    "@vitejs/plugin-legacy": "8",
+    "@vitejs/plugin-react": "6",
+    "prop-types": "15",
+    "react": "19",
+    "react-dom": "19",
+    "vite": "8"
   }
 }

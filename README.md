@@ -12,6 +12,7 @@ Play at http://www.snik.eu/quiz by clicking on the correct answer for each of th
 ## Development
 
 Requires `npm` and a Linux style command line with tools like `sed`.
+This project has long been finished and only undergoes rare routine maintenance like dependency updates, thus we are currently on major version specification only with no commited package-lock.json.
 
 ### Create Questions
 
